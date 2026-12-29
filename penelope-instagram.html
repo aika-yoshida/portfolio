@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NM9VT45M');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Penelope a Casa URAWA Instagram — 開店時からの運用で、投稿から予約へつなぐ動線を設計した実務事例。">
+<title>Penelope a Casa URAWA Instagram — Aika Yoshida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#111111;--ink-soft:#333333;--mute:#6b6b6b;--line:#e3e3e3;
+    --page:#ffffff;--card:#ffffff;
+    --accent:#111111;--accent-deep:#333333;--accent-soft:#f4f4f2;--accent-light:#cfcfcf;
+    --max:1120px;
+    --font:"Inter","Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+    --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s7:64px;--s8:80px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{font-family:var(--font);color:var(--ink);background:var(--page);line-height:1.8;-webkit-font-smoothing:antialiased;letter-spacing:.01em}
+  a{color:inherit}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--s4)}
+  .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:#fff;padding:12px 20px;border-radius:0 0 10px 0;font-size:13px;text-decoration:none}
+  .skip:focus{left:0}
+
+  .topbar{position:relative;z-index:50}
+  .topbar .row{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px;height:68px;padding:0 32px}
+  .topbar .brandwrap{display:flex;align-items:center;gap:14px;min-width:0}
+  .topbar .brand{font-weight:800;letter-spacing:.14em;font-size:13px;text-decoration:none;white-space:nowrap}
+  .topbar nav{display:flex;align-items:center;gap:8px}
+  .topbar nav a{text-decoration:none;font-size:13px;font-weight:600;color:var(--ink-soft);display:inline-flex;align-items:center;min-height:44px;padding:10px;transition:color .15s}
+  .topbar nav a:hover{color:var(--accent)}
+  .topbar .cta{text-decoration:none;font-size:12.5px;font-weight:700;color:#fff;background:var(--ink);padding:12px 20px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;flex:0 0 auto}
+  .topbar .cta:hover{background:var(--accent)}
+  @media(max-width:640px){
+    .topbar .row{padding:0 18px;height:58px;gap:12px}
+    .topbar nav a{font-size:11.5px;padding:10px 6px}
+    .topbar .cta{display:none}
+  }
+
+  header.hero{padding:var(--s7) 0 var(--s6);border-bottom:1px solid var(--line)}
+  .eyebrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:var(--s3)}
+  .tag{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:11px;letter-spacing:.1em;color:var(--ink-soft);background:var(--card)}
+  h1.title{font-size:clamp(24px,3.8vw,36px);line-height:1.18;font-weight:700;letter-spacing:-.01em}
+  .subtitle{font-size:clamp(14px,2vw,17px);color:var(--ink-soft);margin-top:var(--s2);max-width:640px}
+  .metarow{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--line)}
+  .metarow .wide{grid-column:span 2}
+  .metarow .k{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+  .metarow .v{font-size:14px;font-weight:600;line-height:1.5}
+  @media(max-width:720px){.metarow{grid-template-columns:1fr 1fr}}
+
+
+  main section{padding:var(--s6) 0;border-bottom:1px solid var(--line)}
+  .drow{display:grid;grid-template-columns:180px minmax(0,1fr);gap:var(--s4);padding:var(--s3) 0;border-top:1px solid var(--line)}
+  .drow:first-of-type{border-top:none;padding-top:0}
+  @media(max-width:640px){.drow{grid-template-columns:1fr;gap:6px}}
+  .drow dt{font-size:14px;font-weight:800;color:var(--accent-deep)}
+  .drow dd{font-size:14.5px;color:var(--ink-soft)}
+  .drow dd b{color:var(--ink)}
+  .sec-head{font-size:clamp(17px,2.4vw,22px);font-weight:700;line-height:1.3;margin-bottom:var(--s3);letter-spacing:-.005em}
+
+  .sec{max-width:var(--max);margin:0 auto;padding:0 var(--s4);display:grid;grid-template-columns:104px minmax(0,1fr);gap:var(--s5)}
+  @media(max-width:760px){.sec{grid-template-columns:minmax(0,1fr);gap:var(--s2)}}
+  .gut{align-self:start;position:sticky;top:24px}
+  .gut .no{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.06em;display:block}
+  .gut .nm{font-size:10.5px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase;display:block;margin-top:6px;line-height:1.5}
+  @media(max-width:760px){.gut{position:static;display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}.gut .nm{margin-top:0}}
+
+  .sec-lead{color:var(--ink-soft);max-width:680px;font-size:15.5px;margin-bottom:var(--s3)}
+
+  .tldr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:var(--s4);margin-top:var(--s3)}
+  .tldr p.big:last-child{margin-bottom:0}
+  .tldr .lbl{font-size:11px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+  .tldr p.big{font-size:16px;font-weight:400;line-height:1.7;margin:0 0 var(--s3)}
+  .tldr .role{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:var(--s2);margin-top:var(--s2)}
+  .solrow{display:grid;grid-template-columns:56px 1fr;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--line);align-items:start}
+  .solrow:first-of-type{border-top:none;padding-top:0}
+  .solrow .sn{font-size:15px;color:var(--accent);font-weight:700}
+  .solrow h4{font-size:16px;font-weight:700;margin-bottom:4px}
+  .solrow p{font-size:14px;color:var(--ink-soft)}
+
+  .btnrow{display:flex;justify-content:center;padding:var(--s6) 0}
+  .btn{text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.06em;padding:14px 40px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;background:var(--ink);color:#fff;transition:background .15s}
+  .btn:hover{background:var(--accent)}
+
+  footer{padding:var(--s7) 0 var(--s6);background:var(--ink);color:#f2f2f0}
+  footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap}
+  footer h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+  footer a.cta{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--s3);color:#fff;border:1px solid #8a8a8a;padding:12px 22px;border-radius:999px;text-decoration:none;font-size:13px}
+  footer a.cta:hover{background:var(--accent);border-color:var(--accent)}
+  footer .fmeta{font-size:12px;color:#8a8a8a;text-align:right}
+  footer .fmeta a{color:#cfcfcf;text-decoration:none;display:block;padding:4px 0}
+
+  /* ---------- next case / slim footer / back to top ---------- */
+  .nextcase{display:block;text-decoration:none;background:var(--card);transition:background .15s}
+  .nextcase .ncin{display:flex;flex-direction:column;gap:6px;padding:44px 32px 48px;max-width:1120px;margin:0 auto}
+  .nextcase .nc-lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+  .nextcase .nc-title{font-size:clamp(19px,2.8vw,26px);font-weight:700;letter-spacing:-.01em;color:var(--ink);transition:color .15s}
+  .nextcase:hover .nc-title{color:var(--accent)}
+  footer.slimfoot{padding:6px 0;background:transparent;color:var(--mute);border-top:1px solid var(--line)}
+  .slimfoot .fslim{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);max-width:1120px;margin:0 auto;padding:0 32px}
+  .slimfoot nav{display:flex;gap:2px}
+  .slimfoot nav a{color:var(--ink-soft);text-decoration:none;padding:12px 10px;min-height:44px;display:inline-flex;align-items:center;font-size:12.5px}
+  .slimfoot nav a:hover{color:var(--accent)}
+  .totop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:16px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60;box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+  .totop.on{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--accent)}
+
+  /* ---------- TOPと共通のモノトーン：アクセントが黒になったので、ホバーは色ではなく下線・濃淡で示す ---------- */
+  .topbar nav a:hover,.slimfoot nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+  .topbar nav a:hover .dot{background:var(--ink)}
+  .nextcase:hover .nc-title{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+  .topbar .cta:hover,.totop:hover,.btn:hover{background:#333}
+  footer a.cta:hover{background:#fff;border-color:#fff;color:var(--ink)}
+  .pdfbox .acts a:hover{border-color:var(--ink);color:var(--ink);text-decoration:underline}
+  .pdfbox .acts a.solid:hover{background:#333;border-color:#333;color:#fff;text-decoration:none}
+
+  /* ---------- TOPと共通の決まり：区切りは線ではなく余白。ラベルはテキスト、概要は箱にしない ---------- */
+  header.hero,section,main section{border-bottom:none}
+  .metarow{border-top:none}
+  footer.slimfoot{border-top:none}
+  @media(max-width:760px){.gut{border-bottom:none}}
+  .eyebrow{gap:0 8px}
+  .tag{border:0;background:none;padding:0;border-radius:0;font-size:12px;letter-spacing:.02em;color:var(--mute)}
+  .tag+.tag::before{content:"/";margin-right:8px}
+  .tldr{background:none;border:0;border-radius:0;padding:0;max-width:680px}
+  .topbar nav a .dot{display:none}
+  .tldr .role{border-top:none;padding-top:0}
+  /* ---------- Instagram投稿の並び ---------- */
+  .posts{margin-top:var(--s5);display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .posts.reels{max-width:720px;margin:var(--s1) 0 var(--s4)}
+  .posts a{display:block;text-decoration:none;color:var(--ink-soft)}
+  .posts img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px;background:#f4f4f2}
+  .posts span{display:block;font-size:12px;line-height:1.6;margin-top:8px}
+  .posts a:hover span{text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:720px){.posts{gap:8px}}
+  .rate{border-collapse:collapse;margin-bottom:var(--s3);text-align:left}
+  .rate th{font-size:13px;font-weight:400;color:var(--mute);padding:0 var(--s6) 8px 0;white-space:nowrap}
+  .rate td{font-size:clamp(28px,4.6vw,44px);font-weight:700;line-height:1.3;letter-spacing:-.02em;padding:0 var(--s6) 8px 0}
+  .rate td small{font-size:.45em;font-weight:600;letter-spacing:0;margin-left:2px}
+  .rate td.sub{color:var(--mute)}
+  @media(max-width:640px){.rate th,.rate td{padding-right:var(--s3)}}
+</style>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+<body id="top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NM9VT45M"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="topbar">
+  <div class="row">
+    <div class="brandwrap">
+      <a href="index.html" class="brand">AIKA YOSHIDA</a>
+    </div>
+    <nav aria-label="メイン">
+      <a href="index.html#work">Works</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a href="mailto:aika.yos@icloud.com" class="cta"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;flex:0 0 auto"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="M21 3 10 13"/></svg>お問い合わせ</a>
+  </div>
+</header>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">
+      <span class="tag">SNS運用</span>
+      <span class="tag">アクセス解析</span>
+    </div>
+    <h1 class="title">Penelope a Casa URAWA<br>Instagram 制作・運用</h1>
+    <p class="subtitle">2026年11月に開店したイタリアンレストランのInstagram。投稿の制作から運用、分析までを担当し、予約につながる動線をつくりました。</p>
+    <div class="metarow">
+      <div><div class="k">Role / 担当領域</div><div class="v">画像・リール制作、投稿文<br>運用・分析</div></div>
+      <div><div class="k">Timeline / 運用期間</div><div class="v">2026.11 –</div></div>
+      <div><div class="k">Type / 形態</div><div class="v">実務</div></div>
+      <div><div class="k">Account</div><div class="v"><a href="https://www.instagram.com/penelopeacasa_urawa/" target="_blank" rel="noopener">@penelopeacasa_urawa ↗</a></div></div>
+    </div>
+
+    <div class="posts">
+      <a href="https://www.instagram.com/penelopeacasa_urawa/p/DghLQo8j58c/" target="_blank" rel="noopener"><img src="assets/penelope-ig-reserve.webp" width="564" height="705" alt="ネット予約開始を知らせる投稿画像"><span>ネット予約の開始</span></a>
+      <a href="https://www.instagram.com/penelopeacasa_urawa/p/Dg4itaYDJnu/" target="_blank" rel="noopener"><img src="assets/penelope-ig-xmas.webp" width="564" height="705" alt="クリスマスディナーコースを知らせる投稿画像"><span>クリスマスディナー</span></a>
+      <a href="https://www.instagram.com/penelopeacasa_urawa/p/DhPt7iliQbl/" target="_blank" rel="noopener"><img src="assets/penelope-ig-holiday.webp" width="564" height="705" alt="年末年始の営業日カレンダーの投稿画像"><span>年末年始の営業日</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">01</span><span class="nm">Overview</span></div>
+    <div class="col">
+      <h2 class="sec-head">投稿を、予約ページまでつなぐ</h2>
+      <div class="tldr">
+        <p class="big">新規飲食事業として2026年11月に開店したPenelope a Casa URAWA。開店にあわせてInstagramの運用を始め、投稿から公式サイトの予約ページとTableCheckへ進める動線をつくった。公式サイトに来た人のうち予約ページまで進んだ割合は、Instagram経由が11月22.5%、12月前半29.2%。どちらの期間も、検索など他の流入元より高かった。</p>
+        <p class="role"><b>担当：</b>投稿画像のデザイン、リールの撮影・編集、投稿文、投稿計画・運用、数値の分析</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">02</span><span class="nm">Background</span></div>
+    <div class="col">
+      <h2 class="sec-head">背景</h2>
+      <p class="sec-lead">新しい店なので、Instagramも開店と同時のスタートだった。ネット予約、ランチ、クリスマスコースと、開店後に順に始まるサービスをそのつど知らせる必要があった。広告費はゼロで、通常の投稿だけで運用した。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">03</span><span class="nm">Goal</span></div>
+    <div class="col">
+      <h2 class="sec-head">目標</h2>
+      <p class="sec-lead">投稿を見て終わりにせず、予約ページまで進んでもらう。いいねやフォロワーの数だけでなく、サイトに来た人が予約ページに着いたかどうかを見ることにした。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">04</span><span class="nm">Approach</span></div>
+    <div class="col">
+      <h2 class="sec-head">施策</h2>
+      <div class="solrow">
+        <span class="sn">A</span>
+        <div><h4>予約の入口をプロフィールにそろえる</h4><p>投稿文に「ご予約はプロフィールから」と入れ、公式サイトのリンクと「席を予約する」ボタンがあるプロフィールへ案内した。クリスマスの投稿では、画像の中にも予約の手順を書いた。</p></div>
+      </div>
+      <div class="solrow">
+        <span class="sn">B</span>
+        <div><h4>告知は1枚目で用件が分かるようにする</h4><p>開始日、時間、価格、定休日など、来店前に知りたいことを1枚目に置いた。ベージュの地にブラウンの文字を基本にし、クリスマスだけ赤と金で変化をつけた。</p></div>
+      </div>
+      <div class="solrow">
+        <span class="sn">C</span>
+        <div><h4>リールで料理と店内を見せる</h4><p>ブッラータを切り分ける手元や、照明を落とした夜の店内など、静止画の告知では伝わりにくい場面を短い動画にした。3本とも、表示の約87%がフォロワー以外からだった。</p></div>
+      </div>
+      <div class="posts reels">
+      <a href="https://www.instagram.com/penelopeacasa_urawa/reel/Df9SmgRk-Xd/" target="_blank" rel="noopener"><img src="assets/penelope-ig-reel-burrata.webp" width="395" height="632" alt="ブッラータのピッツァのリール" loading="lazy"><span>ブッラータを切り分ける</span></a>
+      <a href="https://www.instagram.com/penelopeacasa_urawa/reel/DfwxsEGigAg/" target="_blank" rel="noopener"><img src="assets/penelope-ig-reel-dinner.webp" width="395" height="632" alt="夜の店内を映したリール" loading="lazy"><span>夜の店内</span></a>
+      <a href="https://www.instagram.com/penelopeacasa_urawa/reel/Dft1Zaei_P9/" target="_blank" rel="noopener"><img src="assets/penelope-ig-reel-table.webp" width="395" height="632" alt="料理を紹介するリール" loading="lazy"><span>大皿料理</span></a>
+      </div>
+      <div class="solrow">
+        <span class="sn">D</span>
+        <div><h4>記録の条件をそろえて比べる</h4><p>投稿ごとの数字は7日目と30日目に記録し、同じ条件で比べた。公式サイトへの流入はGoogleアナリティクスで見て、人数だけでなく、予約ページまで進んだ割合を流入元ごとに比べた。</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">05</span><span class="nm">Results</span></div>
+    <div class="col">
+      <h2 class="sec-head">結果</h2>
+      <table class="rate">
+        <thead><tr><th scope="col">期間</th><th scope="col">Instagram経由</th><th scope="col">その他の流入</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2026年11月</th><td>22.5<small>%</small></td><td class="sub">17.5<small>%</small></td></tr>
+          <tr><th scope="row">12月1〜15日</th><td>29.2<small>%</small></td><td class="sub">15.9<small>%</small></td></tr>
+        </tbody>
+      </table>
+      <p class="sec-lead">公式サイトへの流入のうち、サイト内の予約ページに到達した割合（Googleアナリティクス、セッション単位）。その他の流入は、検索や直接アクセスなどの合算。</p>
+      <p class="sec-lead">フォロワーは広告を使わずに、開店直後の80人（11月15日）から288人（12月19日）に増えた。</p>
+      <p class="sec-lead">12月15日には、来店したお客様がストーリーでシェアしてくれたことで投稿が広がり、1日の表示回数が7,819回になった。この週（12月13〜19日）のフォロワーは82人増で、前の週の25人増を上回った。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec">
+    <div class="gut"><span class="no">06</span><span class="nm">Reflection</span></div>
+    <div class="col">
+      <h2 class="sec-head">振り返り</h2>
+      <p class="sec-lead">この数字で分かるのは、予約ページに着いた割合まで。プロフィールのボタンからTableCheckへ直接進んだ人や、予約が完了した件数は含まない。開店から間もなく母数も少ないので、次はTableCheckの予約件数と合わせて見る。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<a class="nextcase" href="thr-tiktok.html">
+  <span class="ncin">
+    <span class="nc-lbl">Next Case</span>
+    <span class="nc-title">ハリウッドリポーター・ジャパン TikTok →</span>
+  </span>
+</a>
+
+<footer class="slimfoot">
+  <div class="fslim">
+    <span>© 2026 Aika Yoshida</span>
+    <nav aria-label="フッター">
+      <a href="index.html#work">Works</a>
+      <a href="index.html#about">About</a>
+      <a href="mailto:aika.yos@icloud.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="totop" id="totop" href="#top" aria-label="ページ上部へ戻る">↑</a>
+<script>
+(function(){var b=document.getElementById('totop');if(!b)return;
+addEventListener('scroll',function(){b.classList.toggle('on',scrollY>600)},{passive:true});
+})();
+</script>
+
+</body>
+</html>
